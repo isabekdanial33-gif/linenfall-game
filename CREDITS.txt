@@ -1,0 +1,174 @@
+LINENFALL third-party models (Sketchfab, licence CC BY 4.0 unless noted; obtained via the Objaverse archive). Rescaled/split/re-exported, otherwise unmodified.
+
+hero: "Eric Rigged 001 - Rigged 3D Business Man" by Renderpeople - CC Attribution - https://sketchfab.com/3d-models/a46bc9f67aaa415bb4f3241eef900e7f
+washer_laundromat: "Laundromat Washing Machine" by local.yany - CC Attribution - https://sketchfab.com/3d-models/d33dde734e1042ceaf5e6c4ed1085ffc
+laundromat_column: "Laundromat Column" by local.yany - CC Attribution - https://sketchfab.com/3d-models/5a500816e7574aa48677ce6b135995a3
+Decals: ambientCG Leaking* (CC0). Music: original, synthesized for LINENFALL.
+washer_old: "Washing Machine" by goldie - CC Attribution - https://sketchfab.com/3d-models/a27aa928a6664473a0ebfbe2c7f72b23
+washer_coin: "Washing Machine" by sixpence - CC Attribution - https://sketchfab.com/3d-models/4949ac257c7848c7a6c9149218ecfaae
+washer_whirlpool: "Washing Machine Whirpool" by topfrank2013 - CC Attribution - https://sketchfab.com/3d-models/0e0f28026fec40da8c0f1dfd7a8dd45f
+dryer_modern: "Modern Clothes Dryer" by glowbox3d - CC Attribution - https://sketchfab.com/3d-models/ea0080f2433b41578145944a3d0b350c
+stop_sign: "Rusty Stop Sign" by Yanez-Designs - CC Attribution - https://sketchfab.com/3d-models/2225bb40891b4ed083a75bd17e447dd0
+laundry_basket_scan: "Laundry Basket 1  - 3D Scan" by albentan2012 - CC Attribution - https://sketchfab.com/3d-models/34ba28d8a5a24f4ab67fd801ad74e1b6
+cloth_pile: "Large Pile Of Cloth" by ujjvalvfxartist9211 - CC Attribution - https://sketchfab.com/3d-models/145f510921ba45489e1536b3c47b6b85
+clothes_rack: "Clothes rack" by 1-3D.com - CC Attribution-ShareAlike - https://sketchfab.com/3d-models/a48dc39f05754b6ba58f7daf1077661f
+coat_rack: "Standing Coat Racks" by sapizon - CC Attribution - https://sketchfab.com/3d-models/2e167d18d42a4a04b73eb6cb2c9bd509
+clothes_shoes_rack: "Clothes & Shoes Hanger FREE Low Poly" by LadyLionStudios - CC Attribution - https://sketchfab.com/3d-models/54a6f40161f34793aae2ce2495ccef54
+hanger_shirt: "Hangers and Long Sleeve Shirt" by dudecon - CC Attribution - https://sketchfab.com/3d-models/14cc81980a06473a820f811596418fae
+hanger_tee: "Hangers and Tee-shirt" by dudecon - CC Attribution - https://sketchfab.com/3d-models/44e260855c7f4c1ca611af8d2370195a
+hanger_pants: "Hangers and Pants" by dudecon - CC Attribution - https://sketchfab.com/3d-models/37b92fbde5ca45448c50fc2cb6a376d8
+folded_clothes: "Folded clothes" by 1-3D.com - CC Attribution-ShareAlike - https://sketchfab.com/3d-models/ca4932da28ea495db1f9969807d9c107
+folded_scan: "Folded Clothes - Square Scan Challenge" by andrea.nesta - CC Attribution - https://sketchfab.com/3d-models/07de2b503170432ca72c1f6cfeace05b
+laundry_basket: "Basic Laundry Basket" by cdcruz - CC Attribution - https://sketchfab.com/3d-models/926e2afa1d5c4bf6ab1ab1e7460ff62c
+
+Animations: Quaternius Universal Animation Library (CC0).
+Props: Poly Haven (CC0).Carpet: ambientCG Carpet011 (CC0), re-tinted. Footsteps: Kenney Impact Sounds (CC0).
+
+WoodFloor051 (parquet) - ambientCG.com, CC0
+clothes_heap_a: "Pile of clothes" by orphanrtg - CC Attribution - https://sketchfab.com/3d-models/b5a57fb8ff2746e3bd8bfdc4c87f1dad
+clothes_heap_b: "Pile of sports clothes" by duckzjao - CC Attribution - https://sketchfab.com/3d-models/872925ee95b34bb4a8b55d7b90528ad5
+clothes_stack_a: "pile of clothes" by deathcow (vicente betoret ferrero) - CC Attribution - https://sketchfab.com/3d-models/9b2ec5053c3a48218be61812f1fe4e06
+clothes_stack_b: "Laundry Pile Photoscan" by nothen - CC Attribution - https://sketchfab.com/3d-models/4ae1d88efc0742ab848a383a09673da7
+More furniture: Poly Haven (CC0) - painted_wooden_*, vintage_cabinet_01, ClassicNightstand_01, WoodenChair_01, WoodenTable_01, Shelf_01, Sofa_01, GreenChair_01, SchoolDesk_01 and others.
+Breathing: "breathing tired" by mikeask - CC0 - https://opengameart.org/content/breathing-tired
+hero body: "Nathan Animated 003 - Walking 3D Man" by Renderpeople - CC Attribution - https://sketchfab.com/3d-models/143a2b1ea5eb4385ae90a73657aca3bc (subdivided, derived normal/mask maps)
+Karakulya (the scribbled one): body, bones and movement - Quaternius Universal Animation Library mannequin (CC0), stretched, its skin replaced by pen strokes (Tools/karakulya).
+Karakulya's scratching: "Pencil Sounds" packed by AntumDeluge (pencil_erase by damsur, pencil_write by NachtmahrTV) - CC0 - https://opengameart.org/node/132692 ; "drawing with chalk" by sinny - CC0 - https://opengameart.org/content/drawing-with-chalk
+
+Surfaces: Poly Haven (CC0) - dirty_carpet, oak_veneer_01, european_walnut_veneer_04. ambientCG (CC0) - PaintedPlaster017. "ceiling_tile_04" by para - opengameart.org.
+Music: own recordings of works in the public domain, see Resources/Music/CREDITS.txt.
+
+Sounds
+Recordings, cut, filtered, slowed down or layered for LINENFALL (Resources/Sfx: Water, World, Hunt, footsteps, hum_lit, tunnel_air).
+CC BY, changes were made:
+"Jump into Water", "Jump Landing", "Air conditioner hum 2" by Gravity Sound - CC BY 4.0 - https://commons.wikimedia.org/wiki/File:Jump_into_Water_(Gravity_Sound).mp3 ; https://commons.wikimedia.org/wiki/File:Jump_Landing_(Gravity_Sound).mp3 ; https://commons.wikimedia.org/wiki/File:Air_conditioner_hum_2_(Gravity_Sound).wav
+"Underwater sound of a river" by Thomas Bresson - CC BY 4.0 - https://commons.wikimedia.org/wiki/File:Underwater_sound_of_a_river.mp3
+"Stairwell" by Work With Sounds / Torsten Nilsson - CC BY 4.0 - https://commons.wikimedia.org/wiki/File:WWS_Stairwell.ogg
+"Ventilation fan" by Work With Sounds / Technical Museum of Slovenia - CC BY 4.0 - https://commons.wikimedia.org/wiki/File:WWS_Ventilationfan.ogg
+"Video of a fluorescent office lamp" by Erik Palsson (Work With Sounds) - CC BY 3.0 - https://commons.wikimedia.org/wiki/File:Video_of_a_fluorescent_office_lamp.webm
+"Old Light Switch" by Antti Makkonen (Work With Sounds) - CC BY 3.0 - https://commons.wikimedia.org/wiki/File:Old_Light_Switch.webm
+"Water Splash (Yo Frankie!)" and "Ambient Water Drips", Blender Foundation, uploaded by Lamoot - CC BY 3.0 - https://opengameart.org/content/water-splash-yo-frankie ; https://opengameart.org/content/ambient-water-drips
+"Dripping Water" by spookymodem - CC BY 3.0 - https://opengameart.org/content/dripping-water
+"Super Foley Pack" by dklon - CC BY 3.0 - https://opengameart.org/content/super-foley-pack
+"Cloth swing sounds" by Vinrax - CC BY 3.0 - https://opengameart.org/content/cloth-swing-sounds
+"Electricity Sound Effects" by digitl - CC BY 3.0 - https://opengameart.org/content/electricity-sound-effects
+Public domain (Wikimedia Commons): "Bathtub water splashes" by gradha - https://commons.wikimedia.org/wiki/File:Bathtub_water_splashes.ogg ; by stephan: "Water bubbles chortling" - https://commons.wikimedia.org/wiki/File:Water_bubbles_chortling.ogg , "Indoor swimming pool hall" - https://commons.wikimedia.org/wiki/File:Indoor_swimming_pool_hall.ogg , "Knocking on wood or door" - https://commons.wikimedia.org/wiki/File:Knocking_on_wood_or_door.ogg , "Metal cabinet door jarring" - https://commons.wikimedia.org/wiki/File:Metal_cabinet_door_jarring.ogg , "Hitting a wire cage" - https://commons.wikimedia.org/wiki/File:Hitting_a_wire_cage.ogg ; by ezwa: "Three sighs" - https://commons.wikimedia.org/wiki/File:Three_sighs.ogg , "Four sighs" - https://commons.wikimedia.org/wiki/File:Four_sighs.ogg ; "Squeaky door hinge" by MKFI - https://commons.wikimedia.org/wiki/File:Squeaky_door_hinge.ogg
+CC0 (OpenGameArt): by rubberduck: "40 CC0 water / splash / slime SFX" - https://opengameart.org/content/40-cc0-water-splash-slime-sfx , "100 CC0 SFX" - https://opengameart.org/content/100-cc0-sfx , "80 CC0 creature SFX" - https://opengameart.org/content/80-cc0-creature-sfx ; by Zane Little Music: "Fleshy Bone Break/Snap SFX" - https://opengameart.org/content/fleshy-bone-breaksnap-sfx , "Deep Bone Crack/Break SFX" - https://opengameart.org/content/deep-bone-crackbreak-sfx ; "Monster or beast sounds" by pauliuw - https://opengameart.org/content/monster-or-beast-sounds ; "Steps in wood floor" by mikeask - https://opengameart.org/content/steps-in-wood-floor ; "Fantozzi's Footsteps" by qubodup - https://opengameart.org/content/fantozzis-footsteps-grasssand-stone ; "Metal footsteps on concrete" by Thimras - https://opengameart.org/content/metal-footsteps-on-concrete ; "Tree Creaking" by AntumDeluge - https://opengameart.org/content/tree-creaking ; "Electric Buzz" by themightyglider - https://opengameart.org/content/electric-buzz ; "Light Switch Turn On And Off SFX" by FunnyDude - https://opengameart.org/content/light-switch-turn-on-and-off-sfx-0 ; "51 UI sound effects" by Kenney - https://opengameart.org/content/51-ui-sound-effects-buttons-switches-and-clicks
+
+Horror sounds (24 December 2026), all CC0, cut, levelled or layered: freesound.org 794212 "Monster Scream" by DavidJohnson2019, 587354 "Jumpscare Scream" by Breviceps, 688735 "Heartbeat 97 BPM" by Cloud-10, 423869 (whispers) by belarathbone, 693935 by DenzelDev657.
+
+Monsters and blood (25 December 2026), all changed for LINENFALL
+(replaced by our own model on 28 December 2026, no longer in the game) The Blind One: "Demon Creature" by Kailash H Kanojia - CC BY 4.0 - https://sketchfab.com/3d-models/3be2659730ea4e21853f925e05f2b089
+(replaced by our own model on 28 December 2026, no longer in the game) The Drowned One: "Possessed undead" by giantSwing - CC BY 4.0 - https://sketchfab.com/3d-models/7394bdf26d664810b42b83153411cf74 (new skeleton, longer fingers, repainted for LINENFALL)
+(replaced by our own model on 28 December 2026, no longer in the game) The Drowned One until 26 December 2026: "Japanese giant salamander" by darwinmuseum.ru (State Darwin Museum) - CC BY 4.0 - https://sketchfab.com/3d-models/e43652edad5845b1862434a961088950 (simplified for LINENFALL, given bones, a mouth and teeth)
+(replaced by our own model on 28 December 2026, no longer in the game) The Plaster One: "ManThing" by shedmon - CC BY 4.0 - https://sketchfab.com/3d-models/afad51522f28489aa4ce7f50caf0cf66 (repainted as cracked plaster and stretched for LINENFALL)
+(replaced by our own model on 28 December 2026, no longer in the game) The one on the ceiling: "Lesser Cyclops Variant Rig" by DM-913 - CC BY 4.0 - https://sketchfab.com/3d-models/40d31731af1b46b59addd81ed5750db0
+"Human Heart - Textured Game Prop" by robnewman76 - CC BY 4.0 - https://sketchfab.com/3d-models/77470eee45584292887a6f1c4c790228
+"Cirrhotic Liver" by Liz Paton - CC BY 4.0 - https://sketchfab.com/3d-models/8764f9fd638448d1ab8fece4081c0cab
+"Human kidney (Lowpoly example 9k)" by Peter Linejung - CC BY 4.0 - https://sketchfab.com/3d-models/2417146cf20a49b5960c79d554d20650
+"Meat" by mtaesiri - CC BY 4.0 - https://sketchfab.com/3d-models/55a5a5afa9ce4a13acb14f52638f8fab
+Sounds: "Free Gore Foley Sound Pack" by IcySoap - https://icysoap.itch.io/free-gore-foley-sound-pack
+"Gore SFX by Nicholas Judy" (The Designer's Choice) - https://nicholasjudy567.itch.io/the-designers-choice-gore
+"Fleshy Bone Break/Snap SFX" by Zane Little Music - CC0 ; "Tree Creaking" by AntumDeluge - CC0
+"Monster 5" by Sea Fury - CC BY 3.0 - https://commons.wikimedia.org/wiki/File:Sea_Fury_-_Monster_5_(cc-by)_(freesound).mp3
+"Wooden stairs" by Gravity Sound - CC BY 4.0 - https://commons.wikimedia.org/wiki/File:Wooden_stairs_(Gravity_Sound).wav
+"Super Foley Pack" by dklon - CC BY 3.0 - https://opengameart.org/content/super-foley-pack
+CC0: "Demonic Woman Scream" by nick121087, "Cat hissing" by Zabuhailo. Public domain (Wikimedia Commons): "Monster growls", "Monster growls 2", "Windy breath", "Male pain grunts", "Slimy gurgling and retc" by stilgar ; "Creaky wooden casket" by stephan ; "Creaky wooden swivel chair" by chocoholic
+
+Walkthrough: locks, levers, valves, machines (25 December 2026)
+BigSoundBank by Joseph Sardin - CC0 - https://bigsoundbank.com - recordings 0025, 0037, 0052, 0087, 0445, 0536, 0616, 0773, 0805, 1092, 1299, 1803, 2027, 2154, 2414, 3061, 3062, 3063, 3092, 3323, 0580, 0606, 1022, cut and levelled for LINENFALL
+
+
+Things of the walkthrough (Resources/Story, put together by Tools/story/make.py; some parts cut out and recoloured):
+- "Key" by Sjgtrudeau15 (https://sketchfab.com/3d-models/ad78fc71092849ca9cd2f264e14a8167), CC BY 4.0
+- "Old Key" by meerschaumdigital (https://sketchfab.com/3d-models/dcf61f79745b47778ad10aa28199df50), CC BY 4.0
+- "DIG4780C Rusty Golden Key Game Object/Prop" by joshuabonillaDIG2783 (https://sketchfab.com/3d-models/a03f60e8464e494a89a8565d31d57471), CC BY 4.0
+- "Iconic Half-Life red valve" by deepdown (https://sketchfab.com/3d-models/d186e595cad0409697f49beec8757585), CC BY 4.0
+- "Pipe Wheel 3D scan" by zdenkoroman (https://sketchfab.com/3d-models/5b8d5bb5ecdd4d8a80f71eabd4d08249), CC BY 4.0
+- "Pressure gauge" by takeboncog (https://sketchfab.com/3d-models/95cf5b63b15549a2a173bb480577b6a9), CC BY 4.0
+- "Temperture Gauge PBR Asset (Free Download)" by klessgyzen (https://sketchfab.com/3d-models/482944bb78c44034b09826527bae5912), CC BY 4.0
+- "Lever Power Switch" by fengyuan20000303 (https://sketchfab.com/3d-models/374608f75c114b8a9bf41dbc02c51c50), CC BY 4.0
+- "Old lever" by gunnarcorrea (https://sketchfab.com/3d-models/f1075e12ba4a49368e0f29c62881ac73), CC BY 4.0
+- "Metal Door 2" by tboiston (https://sketchfab.com/3d-models/4da6b538427244aaababe36d3e228a40), CC BY 4.0
+- "Metal Door" by Spellkaze (https://sketchfab.com/3d-models/8d56d78187684f54a5c38319b43a5b1d), CC BY 4.0
+- "Exit Door" by Amedhh (https://sketchfab.com/3d-models/00fdc1969f634045bb9dbbcb80743939), CC BY 4.0
+- "Fire Escape / Exit Doors" by bloobloo (https://sketchfab.com/3d-models/4ad9f395571a4dfaadce33dfeccc7a53), CC BY 4.0
+- "Access control panel Signaling" by tasha.kosaykina (https://sketchfab.com/3d-models/3e271a5bc1534fd999616f1ffdfdfb77), CC BY 4.0
+- "Alarm System Control Panel" by edgonzaleztennant (https://sketchfab.com/3d-models/e3e26581572f467d84958a12d6305aae), CC BY 4.0
+- "Old Electrical Switchboard" by 3dwalkabout (https://sketchfab.com/3d-models/951f4260374f4928ac7c5d9e73b49e74), CC BY 4.0
+- "Small Fuse Box" by andrej.lit (https://sketchfab.com/3d-models/1818361dc6554d17bef8c0400959f93f), CC BY 4.0
+- "Cassette-Freepoly.org" by blackrray (https://sketchfab.com/3d-models/11c329b74f8c4b1a95e44d8c475dd452), CC BY 4.0
+- "Exit Sign - FREE Background Prop" by cody_anderson (https://sketchfab.com/3d-models/439d512e33ae4feabf75b47f47a6ec7a), CC BY 4.0
+- further models and pictures from Poly Haven (https://polyhaven.com), CC0
+Pipes, valves and brackets: "Modular Pipes" by Poly Haven (https://polyhaven.com/a/modular_pipes), CC0, repainted.
+Almond water: bottle after "Plastic water bottle" by numbian - CC BY 4.0 - https://sketchfab.com/3d-models/f94e72b7c06446cc85816492af416f8f , simplified, with an own label. Drinking: BigSoundBank by Joseph Sardin, recordings 3247, 3248, 3249 - CC0 - https://bigsoundbank.com , cut and levelled.
+Furniture falling, dragged and broken: BigSoundBank by Joseph SARDIN, 0516, 0536, 0666, 0705, 0773 - CC0 - https://bigsoundbank.com
+
+
+The play hall and the castle (levels Kids and Keep, 26 December 2026; cut, simplified and recoloured for LINENFALL):
+- "Slide PlayGround" by vaedskalw (https://sketchfab.com/3d-models/e59c8559ba42463881732790dcbfbb3c), CC BY 4.0
+- "Small Kids Playhouse" by johnnyp (https://sketchfab.com/3d-models/68e6bbc6cd3d4846baf1b45b1239ec14), CC BY 4.0
+- (replaced by our own model on 28 December 2026, no longer in the game) "Monster Rabbit" by Robin.Mikalsen (https://sketchfab.com/3d-models/6260c930da8b4ec1a960c10ef56d5c5f), CC BY 4.0: the Hare
+- (replaced by our own model on 28 December 2026, no longer in the game) "Lowpoly PBR Knight Armour" by soidev (https://sketchfab.com/3d-models/7e8485a272784e6cb3b5bda68ff319fa), CC BY 4.0: the Guard and the empty suits
+- (replaced by our own model on 28 December 2026, no longer in the game) "Heavy Knight" by JakeHoughton (https://sketchfab.com/3d-models/2343cc4a52be4f1eaa64c995886f8273), CC BY 4.0: the Guard's sword
+- "Medieval Street lantern" by Alexey.inc (https://sketchfab.com/3d-models/1a38842082494b0cb62f74e630a00043), CC BY 4.0
+- "Pack of old towers in ruins" by taz83 (https://sketchfab.com/3d-models/f213359c6cbb4c29bf8880764faa0fb8), CC BY 4.0
+- "Broken Medieval column set" by sousinho (https://sketchfab.com/3d-models/962ed874cf9a4db5bc5405584c29b664), CC BY 4.0
+- "Dead Trees Demo" by Quadra3D (https://sketchfab.com/3d-models/9bdd36641ef541adb51f0d01ddb07b2c), CC BY 4.0
+- walls, rocks, stones, ferns, doors, chandelier, shields, barrels and all other surfaces: Poly Haven (https://polyhaven.com), CC0
+Sounds of both levels, of the Hare and of the Guard: BigSoundBank by Joseph SARDIN, 0127-0129, 0146, 0330-0332, 0355-0360, 0616, 0628, 0830, 1051, 1594, 1595, 1658, 1659, 1846, 1847, 2236-2239, 2574, 2577, 3331-3338, 3461-3464, 3589 - CC0 - https://bigsoundbank.com
+
+The opening film (26 December 2026):
+- "Antique Sofa" by Heliona (https://sketchfab.com/3d-models/5384d703c1094899a45ae0a9a8dee909), CC BY 4.0: cut into a sofa with a lid, a linen box and a loose bottom
+- fabrics of pillows, blankets and sheets: Poly Haven (https://polyhaven.com), CC0
+
+Pillow well of the opening film: "Pillow" by stefevr, "Pillow" by 3dmish, "Blanket and pillows" by niteris - CC BY 4.0 - sketchfab.com, simplified, with other fabrics; "Throw pillows 01" - Poly Haven, CC0
+Screams of the victim: "Male Grunt/Yelling sounds" by HaelDB (CC0 / OGA-BY 3.0); "Screaming" by Macro (CC BY 3.0, https://opengameart.org/content/screaming); "grunts of male death and pain" by thebardofblasphemy (CC0); "Pain sounds" by EmoPreben (CC0); "Aargh! (male screams)" by congusbongus (CC BY 3.0, https://opengameart.org/content/aargh-male-screams); all cut and levelled, those heard under water muffled.
+
+
+The valley (level Vale, 26 December 2026; cut, simplified, given bones and recoloured for LINENFALL):
+- "European Dragon" by ReginaCachoa (https://sketchfab.com/3d-models/82f393a2e6c048ad80c171ce3b3a7b87), CC BY 4.0: the dragon Kept of it: the skeleton (names, places and proportions of the bones, how the skin hung on them). The body, hide and movements are made for LINENFALL (Tools/dragon).
+- (replaced by our own model on 28 December 2026; only the glove of the oath, a part of it, is still in the game) "Knight (Final)" by dangry (https://sketchfab.com/3d-models/6234171380f14c77b3d89efe973e9fab), CC BY 4.0: the knight
+- "Campana SS. Pietro e Paolo - 1863" by ale.proglio (https://sketchfab.com/3d-models/6f96a00b102843d9b22caee1f028aaf1), CC BY 4.0: the bells
+- the towers, the pillars and the knight's sword: as in the castle
+- shape of the mountains: Terrain Tiles on AWS (https://registry.opendata.aws/terrain-tiles/). United States 3DEP (formerly NED) and global GMTED2010 and SRTM terrain data courtesy of the U.S. Geological Survey. Global ETOPO1 terrain data U.S. National Oceanic and Atmospheric Administration.
+- sky "Belfast Sunset (Pure Sky)" and the surfaces of rock and snow: Poly Haven (https://polyhaven.com), CC0
+- fire and smoke: VFX image sequences by Unity Labs Paris (https://unity.com/blog/engine-platform/free-vfx-image-sequences-flipbooks), CC0
+- voice, fire and steps of the dragon: recordings 675513-675519 by craigsmith (https://freesound.org/people/craigsmith/packs/37705/), CC0; "Deep monster roar" (https://opengameart.org/content/cc0-deep-monster-roar), CC0; mixed and slowed down
+"King Gustav Vasa's Helmet with a Gilt Crown" by TheRoyalArmoury (https://sketchfab.com/3d-models/b9766d88112141369b170070fb973c96), CC BY 4.0, made lighter
+"Chalice made of gold" by SebastianSosnowski (https://sketchfab.com/3d-models/10ab0817519343ecb21748b0a8e3542e), CC BY 4.0, made lighter
+the glove of the oath: a part of the knight's armour (see the knight)
+
+The monsters' own voices (Resources/Sfx/Monsters/*/roar, maul, call; made by Tools/roars.py: slowed, layered, roughened), all CC0:
+- freesound.org 391552 "Monster screams" by gpag1; 518297 "High Quality Monster Screech" by NaturesTemper; 837799 "Sea Creature Roar" by Bikkit99; 565024 "Monster screech" by Khrinx; 444445 "Demon Growl" by Voices_Of_Marz; 518135 "Fox scream" by lonskwad2020; 260640 "Pig Squealing" by TheAcidRomance
+- OpenGameArt: "Monster or beast sounds" by pauliuw - https://opengameart.org/content/monster-or-beast-sounds ; "80 CC0 creature SFX" and "80 CC0 creture SFX #2" by rubberduck; "Monster Sound Pack, Volume 1", "Monster Sound Effects 2" by Ogrebane; "CC0 Deep Monster Roar" by trazzz123
+
+Blade in flesh (26 December 2026), all CC0, cut, layered and levelled (Resources/Sfx/Knight/cut_*, cleave_*): freesound.org 395370 "Sword stab 1" by ihitokage; 259542 "stabs.wav" by nicktermer; 512785 "Samurai Slash2" by nekoninja; 870738 "Knife Stabs into Chicken Breasts #1" by CHallSmith; 474575 "Sword stab.wav" by ethanchase7744; 323525 "Bloody Blade.wav" by Kreastricon62; 595795 "Gammon-Meat-Slice" by Joma86; 360796 "vlees_snijden" by dutchlady; 811118 "messy stabber 1" by Logicogonist.
+Ground of the valley (grass, stones, twigs, shrubs): Poly Haven (CC0) - grass_medium_01, grass_medium_02, shrub_03, dry_branches_medium_01, namaqualand_stones_01, rock_moss_set_02, reduced and recoloured.
+Shutters of the play hall: freesound.org 617980 "RollerShutter_IT.wav" by uniuniversal (CC0), cut and softened (Resources/Sfx/Kids/shutter)
+
+Steps, wings, dragon, armour, wind and the drawing one (27 December 2026), all CC0 recordings from freesound.org, cut, slowed, layered and levelled (Tools/night_snd.py): 69572 "Lion roaring.mp3" by Bidone; 263115 "Tiger Roar" by lauramellis; 326868 "Sword_Clash (7).wav" by JohnBuhr; 350424 "Rhinoceros Trumpeting Angry" by bevibeldesign; 364530 "Swords Clash - High Quality #2" by Christopherderp; 378249 "Asoada eerie movement creaking waterphone.wav" by CawawaC; 395038 "Flamethrower_Weapon_Short_Medium_Bursts.wav" by AslakHostaker; 395039 "Flamethrower_Weapon_Long_Bursts.wav" by AslakHostaker; 420466 "Roar.m4a" by tahirahg1991; 440069 "Sword block combo.wav" by ethanchase7744; 500008 "liner gangplank groaning.WAV" by phonoflora; 507467 "Angry Elephant.aiff" by Danjocross; 509534 "FootstepsCarpet.wav" by MindlessTrails; 527844 "Alligator Growls 02.wav" by D.jones; 558969 "Fluorescent Lightbulb Break.wav" by sandb1ns; 571288 "tiger_roar.wav" by Vaporpup; 572216 "Giant Wings Flapping.mp3" by shatterstars; 587443 "Scrap metal dropping / crashing" by SamsterBirdies; 596541 "Large Wings Flapping - Foley.wav" by tothrec2; 611460 "Creaking leather.wav" by guitargeorge-2; 613849 "Footsteps_Mountain_Boots_Snow_Walk_Mono.wav" by Nox_Sound; 711122 "Large Wings / Superhero Cape Foley" by Cultureshock007; 734900 "Monster Guttural Growl, Dry" by DeqstersLab; 759918 "Tramontane Wind on Top of the Canigou Mountain (French Pyrenees)" by davidlagarde; 770083 "Footsteps Knight team - Walk & run, castle hall" by Vrymaa; 790606 "Snow Boots" by Ultra-Edward; 798674 "Human Heartbeat" by RICHERlandTV; 805470 "Harness Armour straps - Baldric or military equipment" by Vrymaa; 813622 "Footsteps - Stone, Rock, Concrete, Cement" by SecureSubset; 838140 "Violin squeaking" by ElSchorscho.
+Conifers of the valley: "Spruce" by evolveduk (sketchfab.com/3d-models/a50a5df3164246a5af97992cec33a143) and "Pine Tree [Game-ready]" by Wenedi (sketchfab.com/3d-models/dc3fbd9205cf4027a4455d1f415e0478), CC BY 4.0, textures changed: rime and snow added. fir_sapling_medium: Poly Haven (CC0).
+Boulders, arms, sky and snow of the valley: Poly Haven (CC0) - boulder_01, namaqualand_boulder_02/03/05, rock_face_01/02, coast_rocks_05, antique_estoc, kite_shield, snow_field_puresky, snow_01; reduced, snow laid on them.
+
+Things on the walls of the yellow rooms (Resources/Wall/Bits.glb): "American electrical wall outlet cover/faces" by viveleroi (sketchfab.com/3d-models/ce3c0bc29dbe4b07acdf068c18d4f603), CC BY 4.0, recoloured; "Simple Light Switch" by BillieBones (sketchfab.com/3d-models/32d02fa06d474f4db5a433aa134be612), CC BY 4.0; fire_alarm by Poly Haven, CC0. All set to true size.
+The laid tables of the castle: Poly Haven (CC0) - wooden_table_02, wooden_stool_02, brass_goblets, brass_candleholders, wooden_bowl_01, treasure_chest, wooden_bucket_02, wooden_barrels_01, wicker_basket_01, wooden_axe, carved_wooden_plate; reduced.
+Doors, creaking harness (27 December 2026), CC0 from freesound.org: 451709 "school bus truck int back door open, close" by kyles; 513793 "heavy door open and close.wav" by lartti; 547024 "Door_handle_opening_creak.wav" by bouncyballblue; 679460 "metal_door_open.wav" by Krokulator.
+
+Movements of the man in the opening film: CMU Graphics Lab Motion Capture Database (mocap.cs.cmu.edu), free for research and commercial use; BVH conversion by B. Hahne. "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217."
+
+Typeface of the name in the shop pictures: Jost, Copyright 2020 The Jost Project Authors, SIL Open Font License 1.1 (https://github.com/indestructible-type).
+
+The man of the opening film: built for LINENFALL in Blender with MPFB / MakeHuman (output CC0): base mesh, skin, eyes, teeth, lashes and brows by the MakeHuman community and Mindfront, CC0 (static.makehumancommunity.org). Hair, beard, skin detail, cloth simulation: made for LINENFALL.
+  shirt pattern: "Men's shirt untucked" by Elvaerwyn, CC BY; draped anew and re-textured
+  trousers: "M Trousers 02" by Mindfront, CC BY 4.0; re-textured
+  shoes: "Sneakers" by culturalibre (MakeHuman community), CC BY, original by yanix; re-textured
+
+The endless world (28 December 2026)
+- heights of the mountains: Terrain Tiles on AWS Open Data (https://registry.opendata.aws/terrain-tiles/), full list of sources: https://github.com/tilezen/joerd/blob/master/docs/attribution.md . Used places: Grand Canyon, Karwendel, Centennial Valley (Montana), Denali, Great Smoky Mountains. 3DEP and SRTM data courtesy of the U.S. Geological Survey; Austria: digital terrain model (c) offene Daten Oesterreichs
+- trees, plants, rocks and cliffs: Poly Haven (https://polyhaven.com), CC0: fir_tree_01, pine_tree_01, fir_sapling_medium, dead_tree_trunk, dead_tree_trunk_02, tree_stump_01, dry_branches_medium_01, grass_medium_01, grass_medium_02, fern_02, nettle_plant, periwinkle_plant, celandine_01, dandelion_01, shrub_02, shrub_03, boulder_01, namaqualand_boulder_02, 03, 04, 06, namaqualand_cliff_01, 02, rock_face_01, rock_moss_set_01, 02, coast_rocks_05, coast_land_rocks_02, sand_rocks_small_01, coastal_cliff_01, 02, mountainside; made lighter, recoloured
+- the dragon, its rider and all monsters: own models of LINENFALL (body forms of the monsters started from MakeHuman / MPFB, CC0)
+- sounds of the lands, of wings, voice and fire, all CC0 from freesound.org: 848732 tedmasterweb, 757868 xkeril, 679753 Sotiris_Laskaris, 505999 DBlover, 844605 RyanKingArt, 454283 and 454092 kyles, 362405 domBanks, 711122 Cultureshock007, 728412 A_Dragon_Speaks, 867029 raphavpires
+- trees in blossom: jacaranda_tree, island_tree_02, tree_small_02 by Poly Haven (https://polyhaven.com), CC0, flowers in place of the leaves; rock of the columns and islands: rock_face_03, Poly Haven, CC0
+
+Voices of the monsters, second set (28 December 2026), all CC0 from freesound.org, cut, slowed, layered (Tools/roars2.py): 320740 "Horror shrieks woman" by AderuMoro; 221547 "Horror scream (high-pitched voice)" by joseppujol; 673423 "Woman Scream 1" by courtneyeck; 532450 "A squeak from HELL" by Beetlemuse; 527845 "Elephant Trumpets Growls.flac" by D.jones; 663855 "elephant_sad.wav" by Brazilio123; 844329 "Stone Slab Door Grinding - Heavy Rock Scrape (Mono)" by NahuelMartinez; 743239 "Metal Grinding 2" by qubodup; 354039 "HowlerMonkey.mp3" by jredd; 397690 "Owl Screeches" by Yacob_l; 575806 "Banshee scream" by junkyard_001; 832436 "Fox screaming during the night" by felix.blume; 554308 "Fox scream in the forest" by nielstii; 679954 "Cat Growling and Hissing" by dinoroki; 455495 "Cat Growl into Hiss.aif" by Wrenasmir; 570989 "180530 Raccoons, scream growl bark whine, falls out of tree 2am TORONTO.flac" by TRP; 332726 "screaming monkey or bird.wav" by sethlind; 826999 "Gurgling-Choking" by JadeW40; 752733 "Man Drowning Underwater" by simonjeffery13; 470174 "43_Grito_Agua.wav" by Atrius1; 437960 "G12-28-Seal Bark.wav" by craigsmith; 253689 "paget_ludovic_2014_2015_si_morse.wav" by LudoLPCIM; 693564 "Dromedaries mooing" by schots; 675428 "S27-06 Panther and wild boar fight.wav" by craigsmith; 352698 "Angry Pig Oinking" by Jofae; 675411 "S02-01 Donkey braying.wav" by craigsmith; 437109 "G38-18-Agitated Horse Whinnies.wav" by craigsmith; 479674 "R13-02-Scared Neighs.wav" by craigsmith; 521832 "Middle Ages War Cry 2.wav" by joelcarrsound; 521831 "Middle Ages War Cry 3.wav" by joelcarrsound; 521830 "Middle Ages War Cry.wav" by joelcarrsound; 621352 "Male Yelling out a War Cry 3 - WITH reverb.wav" by WelvynZPorterSamples; 265554 "Studio roar" by AugustSandberg.
